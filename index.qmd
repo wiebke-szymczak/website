@@ -11,7 +11,13 @@ page-layout: full
 
 # Wiebke Szymczak {.home-name}
 
-[Head of the Research Data Centre<br>Head of the Research Group *Organisational Behavior, Resilience, and Productivity* (from January 2027)<br>Halle Institute for Economic Research (IWH)]{.home-role}
+::: {.home-roles}
+[Head of the Research Data Centre]{.role}
+
+[Head of the Research Group *Organisational Behavior, Resilience, and Productivity* (from January 2027)]{.role}
+
+[Halle Institute for Economic Research (IWH)]{.role-inst}
+:::
 
 [[E-Mail](mailto:wiebke.szymczak@iwh-halle.de)]{.home-link} [[GitHub](https://github.com/wiebke-szymczak)]{.home-link} [[ORCID](https://orcid.org/TODO)]{.home-link} [[IWH](https://www.iwh-halle.de/ueber-das-iwh/team/detail/wiebke-szymczak)]{.home-link}
 

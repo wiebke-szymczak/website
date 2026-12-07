@@ -51,8 +51,12 @@ details > :not(summary), details { line-height: 1.55; }
 .home { max-width: 1100px; margin: 1.5rem auto 0 auto; column-gap: 3rem; }
 .home-side { text-align: left; }
 .home-side .portrait { width: 100%; max-width: 15rem; border-radius: 6px; margin-bottom: 1rem; }
-.home-side h1.home-name { font-size: 1.9rem; margin: 0 0 0.3rem 0; border: none; }
-.home-role { display: block; font-size: 1rem; line-height: 1.45; margin-bottom: 1rem; }
+.home-side h1.home-name { font-size: 1.9rem; margin: 0.4rem 0 0.8rem 0; border: none; }
+.home-roles { margin: 0.4rem 0 1.4rem 0; }
+.home-roles p { margin: 0 0 0.75rem 0; line-height: 1.4; font-size: 0.97rem; }
+.home-roles .role { display: block; }
+.home-roles .role-inst { display: block; color: #666; font-size: 0.88rem; margin-top: 0.15rem; }
+.home-roles p:last-child { margin-top: 1rem; }
 .home-link a {
   display: inline-block; border: 1px solid $maroon; border-radius: 4px;
   padding: 0.1rem 0.5rem; margin: 0 0.3rem 0.4rem 0; font-size: 0.85rem; text-decoration: none;
