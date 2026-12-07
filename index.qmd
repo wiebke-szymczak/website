@@ -14,7 +14,7 @@ page-layout: full
 ::: {.home-roles}
 [Head of the IWH Research Data Centre]{.role}
 
-[Head of the Research Group *Organisational Behavior, Resilience, and Productivity* (from January 2027)]{.role}
+[Head of the IWH Research Group *Organisational Behavior, Resilience, and Productivity* (from January 2027)]{.role}
 
 [Halle Institute for Economic Research (IWH)]{.role-inst}
 :::
