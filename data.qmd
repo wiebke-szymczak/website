@@ -12,8 +12,8 @@ A local-first, offline tool that creates artificial development datasets from co
 :::
 
 ::: {.paper}
-**Principal-agent stakeholder experiment: shareholder-manager game (oTree)**<br>
-oTree apps for the introduction, charity choice and final stage of a principal-agent experiment with a stakeholder externality, in the version run at Chapman University in 2023.
+**Principal-agent stakeholder experiment (oTree)**<br>
+oTree app of a principal-agent game with a stakeholder externality in three treatments (incentive, bonus, flat wage), in the version run at Chapman University in 2023.
 
 [[GitHub](https://github.com/wiebke-szymczak/principal-agent-stakeholder-experiment)]{.pub-links}
 :::
