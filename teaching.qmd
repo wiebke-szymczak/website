@@ -7,6 +7,13 @@ title: "Teaching"
 The core of my teaching: how empirical claims are produced, and what the models behind them assume.
 
 ::: {.paper}
+**Working with Data in Economic Research**<br>
+*PhD short course, IWH Doctoral Programme in Economics (DPE), Halle; Autumn 2025 and March 2027*
+
+The data infrastructures of economic research – commercial databases, research data centres and official statistics – and the methods needed to combine them, including probabilistic record linkage, with attention to the tension between data protection and open science.
+:::
+
+::: {.paper}
 **Decision Theory**<br>
 *Seminar, BSc, Spring 2018, University of Liechtenstein; Lecture, MSc (MIBAS), Winter 2023/24, University of Hamburg*
 
