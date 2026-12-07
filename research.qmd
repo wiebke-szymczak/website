@@ -18,7 +18,7 @@ Text des Abstracts.
 **Delegated Social Responsibility: Is Managerial Prosociality a Source of Agency Cost?**<br>
 IWH Discussion Papers 2/2026
 
-[[DOI](https://doi.org/10.18717/dp9k5a-gs50)]{.pub-links}
+[[DOI](https://doi.org/10.18717/dp9k5a-gs50)]{.pub-links} [[Pre-registration](https://osf.io/bw35g)]{.pub-links}
 :::
 
 ## Peer-Reviewed Publications {.pub-list}
