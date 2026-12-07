@@ -12,6 +12,29 @@ Text des Abstracts.
 </details>
 -->
 
+## Current Projects {.pub-list}
+
+::: {.paper}
+**Structural change and coal phase-out**<br>
+*In preparation, with IWH-CEP*
+
+Together with the IWH Centre for Evidence-based Policy Advice, I am building a microdatabase for the evaluation of the German Investment Act for Coal Regions (InvKG). It links funded projects to firm- and region-level outcomes, creating a basis for evaluating whether structural adjustment funding reaches its intended targets.
+:::
+
+::: {.paper}
+**East German privatisation records**<br>
+*Consortium proposal under review*
+
+I initiated and coordinate a consortium proposal to make the records of East German privatisation accessible as long-term research infrastructure. It is developed with the German Federal Archives and the IAB, and builds on digitisation work carried out at the IWH under Ufuk Akcigit's Max Planck-Humboldt Research Award. The material documents the terms under which an entire economy changed ownership within four years — and is currently not usable for systematic research.
+:::
+
+::: {.paper}
+**Microdata infrastructure**<br>
+*Advisory role; led by IWH-CBPD*
+
+I advise the IWH Centre for Business and Productivity Dynamics on the development of a technical harmonisation infrastructure for cross-country firm-level microdata, including cooperation with national statistical institutes to enable durable provision within secure data environments.
+:::
+
 ## Working Papers {.pub-list}
 
 ::: {.paper}
