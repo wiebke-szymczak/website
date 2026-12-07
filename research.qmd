@@ -25,20 +25,14 @@ IWH Discussion Papers 2/2026
 
 ::: {.paper}
 **Synthetic agents in delegated social dilemmas**
-
-I replicate a principal-agent experiment on delegated stakeholder decisions with large language models as synthetic agents and compare their choices with those of human participants. A preregistered extension varies the firm's stated purpose, from shareholder primacy to stakeholder orientation, and examines how the agents justify their decisions.
 :::
 
 ::: {.paper}
 **Disclosure regulation and the invisibility of opportunity costs**
-
-Using AI-assisted coding of public comment letters on SEC rulemakings, I trace which consequences of regulation are articulated in consultation and which enter the final rule. The project examines whether foregone opportunities, which are harder to specify than direct compliance costs, are systematically underweighted.
 :::
 
 ::: {.paper}
 **When Growth Opportunities Fade: Executive Incentives and Defensive Appropriation**
-
-Executives whose pay is tied to the share price may defend measured returns by shifting costs onto dimensions to which the stock market responds little, such as environmental performance. I link executives' equity incentives to the obsolescence of firms' technologies and to environmental incidents.
 :::
 
 ## Peer-Reviewed Publications {.pub-list}
