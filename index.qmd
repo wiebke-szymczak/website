@@ -36,8 +36,8 @@ When a rule's costs can be counted but its foreclosed opportunities cannot, who 
 :::
 
 ::: {.featured}
-### Algorithmic advice and responsibility
-When a machine advises, responsibility shifts — and with it, who can be held to account.
+### Synthetic agents in delegated social dilemmas
+When AI agents take the manager's place, do they pass costs on to third parties as humans do — and does the firm's stated purpose change that?
 :::
 
 [All research →](research.qmd)
