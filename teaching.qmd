@@ -2,12 +2,75 @@
 title: "Teaching"
 ---
 
-## Working with Data in Economics
+## Methods and decision-making {.pub-list}
 
-PhD course at the IWH on research data infrastructures, data access and reproducible workflows.
+The core of my teaching: how empirical claims are produced, and what the models behind them assume.
 
-<!-- TODO: Semester, Beschreibung, ggf. Materialien unter files/ -->
+::: {.paper}
+**Decision Theory**<br>
+*Seminar, BSc, Spring 2018, University of Liechtenstein; Lecture, MSc (MIBAS), Winter 2023/24, University of Hamburg*
 
-## Earlier teaching
+Rational choice under certainty, ignorance and risk, game theory and behavioural models of choice, with student presentations on the Nobel contributions that shaped the field.
+:::
 
-TODO
+::: {.paper}
+**Quantitative Analysis**<br>
+*Seminar, BSc, Spring 2017, University of Liechtenstein*
+
+Applied econometrics through group projects on raw market data and data from my own experiments: hypothesis formulation and testing, parametric and non-parametric.
+:::
+
+::: {.paper}
+**Research Methods in Business Research**<br>
+*Lecture, BSc, Winter 2017/18 and 2018/19, University of Liechtenstein*
+
+The steps of an empirical investigation, from problem identification and literature review to data collection, analysis and reporting.
+:::
+
+## Corporate governance and corporate purpose {.pub-list}
+
+Courses on the mechanisms that decide whose interests a firm serves — the subject of my research.
+
+::: {.paper}
+**Rethinking Corporate Purpose: From Shareholder Primacy to Sustainability**<br>
+*Seminar, PhD Summer School, Summer 2024, University of Warsaw*
+:::
+
+::: {.paper}
+**Critical Perspectives on Corporate Governance and CSR**<br>
+*Seminar, MSc (MIBAS), Summer 2021 and Winter 2022/23, University of Hamburg*
+
+Theories of the corporate objective, convergence and heterogeneity across governance systems, performance measurement and regulatory approaches, taught through student presentations and written argument.
+:::
+
+## Core curriculum {.pub-list}
+
+Foundational teaching across three institutions, in German and English, from large introductory cohorts to Master level.
+
+::: {.paper}
+**Basic Principles of Business Administration**<br>
+*Tutorial, BA Socioeconomics, Summer 2022 and Summer 2024, University of Hamburg*
+
+The introductory course of the degree, taught in German across two parallel groups.
+:::
+
+::: {.paper}
+**Principles of Corporate Finance**<br>
+*Tutorial, BSc, 2016–2018, University of Liechtenstein*
+
+Capital budgeting, valuation and financing decisions, in German across two parallel groups.
+:::
+
+::: {.paper}
+**Financial Markets**<br>
+*Lecture, MSc Finance, Winter 2016/17 to 2019/20, University of Liechtenstein*
+
+A condensed review of the BSc finance curriculum for incoming Master students: valuation, market efficiency and behavioural anomalies, capital structure and agency conflicts.
+:::
+
+::: {.paper}
+**Risk Management and Derivatives**<br>
+*Lecture, BSc, Summer 2017, Ramkhamhaeng University, Bangkok*
+
+Options, futures, swaps and credit derivatives, and their use in hedging financial risk.
+:::
