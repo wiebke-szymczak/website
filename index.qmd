@@ -23,11 +23,11 @@ I have been at the Halle Institute for Economic Research (IWH) – Member of the
 
 I received my PhD in economics from the University of Liechtenstein. I subsequently did research and taught as a postdoctoral researcher at Durham University and the University of Hamburg, and served as interim professor at the University of Göttingen, before joining the IWH in 2024.
 
-## Selected research
+## Current research
 
 ::: {.featured}
-### Contracts and delegated responsibility
-When managers decide over third parties, who ends up bearing the cost of their discretion?
+### Synthetic agents in delegated social dilemmas
+When AI agents take the manager's place, do they pass costs on to third parties as humans do — and does the firm's stated purpose change that?
 :::
 
 ::: {.featured}
@@ -36,8 +36,8 @@ When a rule's costs can be counted but its foreclosed opportunities cannot, who 
 :::
 
 ::: {.featured}
-### Synthetic agents in delegated social dilemmas
-When AI agents take the manager's place, do they pass costs on to third parties as humans do — and does the firm's stated purpose change that?
+### Executive incentives and environmental performance
+When growth opportunities fade and pay is tied to the share price, which costs do executives shift onto margins the market barely sees?
 :::
 
 [All research →](research.qmd)
