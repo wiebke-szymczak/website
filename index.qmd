@@ -26,15 +26,15 @@ I received my PhD in economics from the University of Liechtenstein. I subsequen
 ## Selected research
 
 ::: {.featured}
-### Discretionary Pay and the Source of Measured Performance
-*Working paper* · [Paper](files/TODO.pdf)
+### Delegated Social Responsibility: Is Managerial Prosociality a Source of Agency Cost?
+*IWH Discussion Papers 2/2026* · [DOI](https://doi.org/10.18717/dp9k5a-gs50)
 
 TODO Abstract (gekürzt, ca. 80–120 Wörter).
 :::
 
 ::: {.featured}
-### Delegated Social Responsibility: Is Managerial Prosociality a Source of Agency Cost?
-*IWH Discussion Paper 2/2026* · [Paper](https://www.iwh-halle.de/publikationen/detail/delegated-social-responsibility-is-managerial-prosociality-a-source-of-agency-cost-working-paper)
+### Climate (in)action? The relationship between CEO early-life experiences and corporate climate policies
+with Simone A. Wagner and Timo Busch · *Ecological Economics*, 2025 · [DOI](https://doi.org/10.1016/j.ecolecon.2025.108635)
 
 TODO Abstract (gekürzt, ca. 80–120 Wörter).
 :::

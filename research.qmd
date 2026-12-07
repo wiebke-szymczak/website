@@ -4,82 +4,86 @@ title: "Research"
 
 <!--
 Pflege-Hinweis: Jeder Eintrag folgt demselben Muster.
-Abstract im <details>-Block; Links (Paper, DOI, Daten, Code) nur setzen, wenn vorhanden.
+Abstract optional als aufklappbarer Block direkt unter dem Eintrag:
+
+<details>
+<summary>Abstract</summary>
+Text des Abstracts.
+</details>
 -->
 
 ## Working Papers {.pub-list}
 
 ::: {.paper}
-**Discretionary Pay and the Source of Measured Performance**<br>
-with TODO coauthors
-
-[[Paper](files/TODO.pdf)]{.pub-links}
-
-<details>
-<summary>Abstract</summary>
-TODO Abstract.
-</details>
-:::
-
-::: {.paper}
 **Delegated Social Responsibility: Is Managerial Prosociality a Source of Agency Cost?**<br>
 IWH Discussion Papers 2/2026
 
-[[Paper](https://www.iwh-halle.de/publikationen/detail/delegated-social-responsibility-is-managerial-prosociality-a-source-of-agency-cost-working-paper)]{.pub-links}
-
-<details>
-<summary>Abstract</summary>
-TODO Abstract.
-</details>
+[[DOI](https://doi.org/10.18717/dp9k5a-gs50)]{.pub-links}
 :::
 
-## Publications {.pub-list}
+## Peer-Reviewed Publications {.pub-list}
 
 ::: {.paper}
-Szymczak, W. (2026). When Protecting Children Hits the Bottom Line: Evidence From SDG2000 Firms. *Scandinavian Journal of Management*, 42(2).
-[[DOI](https://doi.org/TODO)]{.pub-links}
+**When protecting children hits the bottom line: Evidence from SDG2000 firms**<br>
+*Scandinavian Journal of Management*, 42(2), 2026
 
-<details>
-<summary>Abstract</summary>
-TODO Abstract.
-</details>
+[[DOI](https://doi.org/10.1016/j.scaman.2026.101456)]{.pub-links}
 :::
 
 ::: {.paper}
-Busch, T., Szymczak, W., & Wagner, S. A. (2025). Climate (In)action? The Relationship between CEO Early-Life Experiences and Corporate Climate Policies. *Ecological Economics*, 237.
-[[DOI](https://doi.org/TODO)]{.pub-links}
+**Climate (in)action? The relationship between CEO early-life experiences and corporate climate policies**<br>
+with Simone A. Wagner and Timo Busch<br>
+*Ecological Economics*, 237, 108635, 2025
 
-<details>
-<summary>Abstract</summary>
-TODO Abstract.
-</details>
+[[DOI](https://doi.org/10.1016/j.ecolecon.2025.108635)]{.pub-links}
 :::
 
 ::: {.paper}
-Angerer, M., Hanke, M., Shakina, E., & Szymczak, W. (2025). The Effect of Different Saving Mechanisms in Pension Saving Behavior: Evidence from a Life-Cycle Experiment. *Journal of Risk and Financial Management*, 18(5).
-[[DOI](https://doi.org/TODO)]{.pub-links}
+**The effect of different saving mechanisms in pension saving behavior: Evidence from a life-cycle experiment**<br>
+with Martin Angerer, Michael Hanke and Ekaterina Shakina<br>
+*Journal of Risk and Financial Management*, 18(5), 240, 2025
 
-<details>
-<summary>Abstract</summary>
-TODO Abstract.
-</details>
+[[DOI](https://doi.org/10.3390/jrfm18050240)]{.pub-links}
 :::
 
 ::: {.paper}
-TODO Authors (Year). TODO Title. *Journal of Banking and Finance*, TODO.
-[[DOI](https://doi.org/TODO)]{.pub-links}
+**A test of the Modigliani-Miller theorem, dividend policy, and algorithmic arbitrage in experimental asset markets**<br>
+with Tibor Neugebauer and Jason Shachat<br>
+*Journal of Banking and Finance*, 154, 106814, 2023
+
+[[DOI](https://doi.org/10.1016/j.jbankfin.2023.106814)]{.pub-links}
 :::
 
 ::: {.paper}
-TODO Authors (Year). TODO Title. *Journal of Economic Dynamics and Control*, TODO.
-[[DOI](https://doi.org/TODO)]{.pub-links}
+**Losing funds or losing face? Reputation and accountability in the credit rating industry**<br>
+with Martin Angerer and Matthias Meng-Romero<br>
+*Journal of Economic Dynamics and Control*, 143, 104520, 2022
+
+[[DOI](https://doi.org/10.1016/j.jedc.2022.104520)]{.pub-links}
 :::
 
 ::: {.paper}
-TODO Authors (Year). TODO Title. *Journal of Economic Behavior and Organization*, TODO.
-[[DOI](https://doi.org/TODO)]{.pub-links}
+**The impact of endogenous and exogenous cash inflows in experimental asset markets**<br>
+with Martin Angerer<br>
+*Journal of Economic Behavior and Organization*, 166, 2019
+
+[[DOI](https://doi.org/10.1016/j.jebo.2019.08.009)]{.pub-links}
 :::
 
-## Work in Progress {.pub-list}
+## Data Publications {.pub-list}
 
-TODO
+::: {.paper}
+**BMWE-Datenbank Investitionsgesetz Kohleregionen (InvKG): Fördermaßnahmen im Kohleausstieg**<br>
+with Mirko Titze, Matthias Brachert and Alexander Giebler<br>
+Dataset, v1, CC-BY-4.0. Halle Institute for Economic Research, 2026
+
+[[DOI](https://doi.org/10.5281/zenodo.19354216)]{.pub-links}
+:::
+
+::: {.paper}
+**Daten der Fördermaßnahmen im Rahmen des Investitionsgesetzes Kohleregionen (InvKG)**<br>
+with Matthias Brachert, Alexander Giebler and Mirko Titze<br>
+IWH Technical Reports 1/2026
+
+[[DOI](https://doi.org/10.18717/trhk-s803)]{.pub-links}
+:::
