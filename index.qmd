@@ -28,16 +28,22 @@ I received my PhD in economics from the University of Liechtenstein. I subsequen
 ::: {.featured}
 ### Synthetic agents in delegated social dilemmas
 When AI agents take the manager's place, do they pass costs on to third parties as humans do — and does the firm's stated purpose change that?
+
+I replicate a principal-agent experiment on delegated stakeholder decisions with large language models as synthetic agents and compare their choices with those of human participants. A preregistered extension varies the firm's stated purpose, from shareholder primacy to stakeholder orientation, and examines how the agents justify their decisions.
 :::
 
 ::: {.featured}
 ### Disclosure regulation and the invisibility of opportunity costs
 When a rule's costs can be counted but its foreclosed opportunities cannot, who ends up paying for the difference?
+
+Using AI-assisted coding of public comment letters on SEC rulemakings, I trace which consequences of regulation are articulated in consultation and which enter the final rule. The project examines whether foregone opportunities, which are harder to specify than direct compliance costs, are systematically underweighted.
 :::
 
 ::: {.featured}
 ### When Growth Opportunities Fade: Executive Incentives and Defensive Appropriation
 When growth opportunities fade and pay is tied to the share price, which costs do executives shift onto margins the market barely sees?
+
+Executives whose pay is tied to the share price may defend measured returns by shifting costs onto dimensions to which the stock market responds little, such as environmental performance. I link executives' equity incentives to the obsolescence of firms' technologies and to environmental incidents.
 :::
 
 [All research →](research.qmd)
