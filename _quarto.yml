@@ -18,8 +18,8 @@ website:
         text: About
       - href: research.qmd
         text: Research
-      - href: software.qmd
-        text: Software & Data
+      - href: data.qmd
+        text: Data & Infrastructure
       - href: teaching.qmd
         text: Teaching
       - href: cv.qmd
