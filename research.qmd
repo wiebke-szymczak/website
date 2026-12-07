@@ -21,20 +21,6 @@ IWH Discussion Papers 2/2026
 [[DOI](https://doi.org/10.18717/dp9k5a-gs50)]{.pub-links}
 :::
 
-## Work in Progress {.pub-list}
-
-::: {.paper}
-**Synthetic agents in delegated social dilemmas**
-:::
-
-::: {.paper}
-**Disclosure regulation and the invisibility of opportunity costs**
-:::
-
-::: {.paper}
-**When Growth Opportunities Fade: Executive Incentives and Defensive Appropriation**
-:::
-
 ## Peer-Reviewed Publications {.pub-list}
 
 ::: {.paper}
@@ -82,4 +68,18 @@ with Martin Angerer<br>
 *Journal of Economic Behavior and Organization*, 166, 2019
 
 [[DOI](https://doi.org/10.1016/j.jebo.2019.08.009)]{.pub-links}
+:::
+
+## Work in Progress {.pub-list}
+
+::: {.paper}
+**Synthetic agents in delegated social dilemmas**
+:::
+
+::: {.paper}
+**Disclosure regulation and the invisibility of opportunity costs**
+:::
+
+::: {.paper}
+**When Growth Opportunities Fade: Executive Incentives and Defensive Appropriation**
 :::
