@@ -11,7 +11,7 @@ page-layout: full
 
 # Wiebke Szymczak {.home-name}
 
-[Head of the Research Data Centre, Halle Institute for Economic Research (IWH)]{.home-role}
+[Head of the Research Data Centre<br>Head of the Research Group *Organisational Behavior, Resilience, and Productivity* (from January 2027)<br>Halle Institute for Economic Research (IWH)]{.home-role}
 
 [[E-Mail](mailto:wiebke.szymczak@iwh-halle.de)]{.home-link} [[GitHub](https://github.com/wiebke-szymczak)]{.home-link} [[ORCID](https://orcid.org/TODO)]{.home-link} [[IWH](https://www.iwh-halle.de/ueber-das-iwh/team/detail/wiebke-szymczak)]{.home-link}
 
@@ -19,7 +19,7 @@ page-layout: full
 
 :::: {.g-col-12 .g-col-md-8 .home-main}
 
-I have been at the Halle Institute for Economic Research (IWH) – Member of the Leibniz Association since 2024 and have headed the IWH Research Data Centre since January 2025. My research focuses on organizational economics, corporate governance and incentive systems, and the economic analysis of regulation and institutions. Methodologically, I work with experiments, firm-level and administrative data, and text-as-data approaches.
+I have been at the Halle Institute for Economic Research (IWH) – Member of the Leibniz Association since 2024 and have headed the IWH Research Data Centre since January 2025. From January 2027, I will also lead the research group *Organisational Behavior, Resilience, and Productivity*. My research focuses on organizational economics, corporate governance and incentive systems, and the economic analysis of regulation and institutions. Methodologically, I work with experiments, firm-level and administrative data, and text-as-data approaches.
 
 I received my PhD in economics from the University of Liechtenstein. I subsequently did research and taught as a postdoctoral researcher at Durham University and the University of Hamburg, and served as interim professor at the University of Göttingen, before joining the IWH in 2024.
 
