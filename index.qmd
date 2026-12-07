@@ -12,7 +12,7 @@ page-layout: full
 # Wiebke Szymczak {.home-name}
 
 ::: {.home-roles}
-[Head of the Research Data Centre]{.role}
+[Head of the IWH Research Data Centre]{.role}
 
 [Head of the Research Group *Organisational Behavior, Resilience, and Productivity* (from January 2027)]{.role}
 
