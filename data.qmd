@@ -11,6 +11,13 @@ A local-first, offline tool that creates artificial development datasets from co
 [[GitHub](https://github.com/wiebke-szymczak/rdc-sandbox-generator)]{.pub-links}
 :::
 
+::: {.paper}
+**Principal-agent stakeholder experiment: shareholder-manager game (oTree)**<br>
+oTree apps for the introduction, charity choice and final stage of a principal-agent experiment with a stakeholder externality, in the version run at Chapman University in 2023.
+
+[[GitHub](https://github.com/wiebke-szymczak/principal-agent-stakeholder-experiment)]{.pub-links}
+:::
+
 ## Data Publications {.pub-list}
 
 ::: {.paper}
