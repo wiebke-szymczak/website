@@ -1,0 +1,7 @@
+---
+title: "Privacy / Datenschutz"
+---
+
+This site is a static website hosted on GitHub Pages (GitHub Inc.). It sets no cookies and uses no analytics or tracking. When you visit the site, GitHub processes technical access data (e.g. IP address) to deliver the pages; see the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+<!-- TODO: Text prüfen; Verantwortliche Stelle wie im Impressum. -->

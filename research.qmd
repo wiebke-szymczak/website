@@ -1,0 +1,85 @@
+---
+title: "Research"
+---
+
+<!--
+Pflege-Hinweis: Jeder Eintrag folgt demselben Muster.
+Abstract im <details>-Block; Links (Paper, DOI, Daten, Code) nur setzen, wenn vorhanden.
+-->
+
+## Working Papers {.pub-list}
+
+::: {.paper}
+**Discretionary Pay and the Source of Measured Performance**<br>
+with TODO coauthors
+
+[[Paper](files/TODO.pdf)]{.pub-links}
+
+<details>
+<summary>Abstract</summary>
+TODO Abstract.
+</details>
+:::
+
+::: {.paper}
+**Delegated Social Responsibility: Is Managerial Prosociality a Source of Agency Cost?**<br>
+IWH Discussion Papers 2/2026
+
+[[Paper](https://www.iwh-halle.de/publikationen/detail/delegated-social-responsibility-is-managerial-prosociality-a-source-of-agency-cost-working-paper)]{.pub-links}
+
+<details>
+<summary>Abstract</summary>
+TODO Abstract.
+</details>
+:::
+
+## Publications {.pub-list}
+
+::: {.paper}
+Szymczak, W. (2026). When Protecting Children Hits the Bottom Line: Evidence From SDG2000 Firms. *Scandinavian Journal of Management*, 42(2).
+[[DOI](https://doi.org/TODO)]{.pub-links}
+
+<details>
+<summary>Abstract</summary>
+TODO Abstract.
+</details>
+:::
+
+::: {.paper}
+Busch, T., Szymczak, W., & Wagner, S. A. (2025). Climate (In)action? The Relationship between CEO Early-Life Experiences and Corporate Climate Policies. *Ecological Economics*, 237.
+[[DOI](https://doi.org/TODO)]{.pub-links}
+
+<details>
+<summary>Abstract</summary>
+TODO Abstract.
+</details>
+:::
+
+::: {.paper}
+Angerer, M., Hanke, M., Shakina, E., & Szymczak, W. (2025). The Effect of Different Saving Mechanisms in Pension Saving Behavior: Evidence from a Life-Cycle Experiment. *Journal of Risk and Financial Management*, 18(5).
+[[DOI](https://doi.org/TODO)]{.pub-links}
+
+<details>
+<summary>Abstract</summary>
+TODO Abstract.
+</details>
+:::
+
+::: {.paper}
+TODO Authors (Year). TODO Title. *Journal of Banking and Finance*, TODO.
+[[DOI](https://doi.org/TODO)]{.pub-links}
+:::
+
+::: {.paper}
+TODO Authors (Year). TODO Title. *Journal of Economic Dynamics and Control*, TODO.
+[[DOI](https://doi.org/TODO)]{.pub-links}
+:::
+
+::: {.paper}
+TODO Authors (Year). TODO Title. *Journal of Economic Behavior and Organization*, TODO.
+[[DOI](https://doi.org/TODO)]{.pub-links}
+:::
+
+## Work in Progress {.pub-list}
+
+TODO

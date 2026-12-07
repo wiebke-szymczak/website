@@ -1,0 +1,23 @@
+---
+title: "Curriculum Vitae"
+---
+
+[Download CV (PDF)](files/cv.pdf)
+
+## Positions
+
+- From 01/2027: Head of Research Group *Organisational Behavior, Resilience, and Productivity*, IWH
+- Since 01/2025: Head of the Research Data Centre, IWH
+- 10/2024–12/2024: Deputy Head of the Research Data Centre, IWH
+- TODO: Interim Professor, University of Göttingen
+- TODO: Postdoctoral Researcher, University of Hamburg
+- TODO: Postdoctoral Researcher, Durham University
+
+## Education
+
+- TODO: PhD in Economics, University of Liechtenstein
+
+## Service
+
+- Deputy Chair, Monitoring Commission, Committee for Research Data Infrastructure, German Data Forum (RatSWD)
+- Auditor, Society for Experimental Finance (TODO years)

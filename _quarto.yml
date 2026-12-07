@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME
+    - files/
+
+lang: en
+
+website:
+  title: "Wiebke Szymczak"
+  site-url: "https://wiebke-szymczak.com"
+  description: "Behavioral and organizational economics, experimental finance, research data infrastructure."
+  page-navigation: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: software.qmd
+        text: Software & Data
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/wiebke-szymczak
+        aria-label: GitHub
+      - icon: envelope
+        href: "mailto:wiebke.szymczak@iwh-halle.de"
+        aria-label: E-Mail
+  page-footer:
+    left: "© 2026 Wiebke Szymczak"
+    right:
+      - text: "Imprint"
+        href: imprint.qmd
+      - text: "Privacy"
+        href: privacy.qmd
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: false
+    anchor-sections: true

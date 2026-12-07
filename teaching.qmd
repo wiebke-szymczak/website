@@ -1,0 +1,13 @@
+---
+title: "Teaching"
+---
+
+## Working with Data in Economics
+
+PhD course at the IWH on research data infrastructures, data access and reproducible workflows.
+
+<!-- TODO: Semester, Beschreibung, ggf. Materialien unter files/ -->
+
+## Earlier teaching
+
+TODO

@@ -1,0 +1,46 @@
+---
+pagetitle: "Wiebke Szymczak"
+page-layout: full
+---
+
+::::: {.grid .home}
+
+:::: {.g-col-12 .g-col-md-4 .home-side}
+
+![](images/portrait.jpg){.portrait fig-alt="Portrait of Wiebke Szymczak"}
+
+# Wiebke Szymczak {.home-name}
+
+[Head of the Research Data Centre, Halle Institute for Economic Research (IWH)]{.home-role}
+
+[[E-Mail](mailto:wiebke.szymczak@iwh-halle.de)]{.home-link} [[GitHub](https://github.com/wiebke-szymczak)]{.home-link} [[ORCID](https://orcid.org/TODO)]{.home-link} [[IWH](https://www.iwh-halle.de/ueber-das-iwh/team/detail/wiebke-szymczak)]{.home-link}
+
+::::
+
+:::: {.g-col-12 .g-col-md-8 .home-main}
+
+I have been at the Halle Institute for Economic Research (IWH) – Member of the Leibniz Association since 2024 and have headed the IWH Research Data Centre since January 2025. My research focuses on organizational economics, corporate governance and incentive systems, and the economic analysis of regulation and institutions. Methodologically, I work with experiments, firm-level and administrative data, and text-as-data approaches.
+
+I received my PhD in economics from the University of Liechtenstein. I subsequently did research and taught as a postdoctoral researcher at Durham University and the University of Hamburg, and served as interim professor at the University of Göttingen, before joining the IWH in 2024.
+
+## Selected research
+
+::: {.featured}
+### Discretionary Pay and the Source of Measured Performance
+*Working paper* · [Paper](files/TODO.pdf)
+
+TODO Abstract (gekürzt, ca. 80–120 Wörter).
+:::
+
+::: {.featured}
+### Delegated Social Responsibility: Is Managerial Prosociality a Source of Agency Cost?
+*IWH Discussion Paper 2/2026* · [Paper](https://www.iwh-halle.de/publikationen/detail/delegated-social-responsibility-is-managerial-prosociality-a-source-of-agency-cost-working-paper)
+
+TODO Abstract (gekürzt, ca. 80–120 Wörter).
+:::
+
+[All research →](research.qmd)
+
+::::
+
+:::::

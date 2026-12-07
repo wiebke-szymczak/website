@@ -1,0 +1,12 @@
+---
+title: "Imprint / Impressum"
+---
+
+Angaben gemäß § 5 DDG
+
+Wiebke Szymczak
+TODO Anschrift
+
+E-Mail: wiebke.szymczak@iwh-halle.de
+
+<!-- TODO: Anschrift ergänzen; ggf. dienstliche Anschrift des IWH, falls zulässig. -->
