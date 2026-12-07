@@ -26,17 +26,18 @@ I received my PhD in economics from the University of Liechtenstein. I subsequen
 ## Selected research
 
 ::: {.featured}
-### Delegated Social Responsibility: Is Managerial Prosociality a Source of Agency Cost?
-*IWH Discussion Papers 2/2026* · [DOI](https://doi.org/10.18717/dp9k5a-gs50)
-
-TODO Abstract (gekürzt, ca. 80–120 Wörter).
+### Contracts and delegated responsibility
+When managers decide over third parties, who ends up bearing the cost of their discretion?
 :::
 
 ::: {.featured}
-### Climate (in)action? The relationship between CEO early-life experiences and corporate climate policies
-with Simone A. Wagner and Timo Busch · *Ecological Economics*, 2025 · [DOI](https://doi.org/10.1016/j.ecolecon.2025.108635)
+### Disclosure regulation and the invisibility of opportunity costs
+When a rule's costs can be counted but its foreclosed opportunities cannot, who ends up paying for the difference?
+:::
 
-TODO Abstract (gekürzt, ca. 80–120 Wörter).
+::: {.featured}
+### Algorithmic advice and responsibility
+When a machine advises, responsibility shifts — and with it, who can be held to account.
 :::
 
 [All research →](research.qmd)
