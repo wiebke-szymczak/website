@@ -49,5 +49,5 @@ IWH Technical Reports 1/2026
 **RDC Data Sandbox Generator**<br>
 A local-first, offline tool that creates artificial development datasets from confidential research data, so that analysis code can be written and tested outside the secure environment.
 
-[[GitHub](https://github.com/wiebke-szymczak/TODO)]{.pub-links} [[Zenodo DOI](https://doi.org/TODO)]{.pub-links}
+[[GitHub](https://github.com/wiebke-szymczak/rdc-sandbox-generator)]{.pub-links}
 :::
