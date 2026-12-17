@@ -28,6 +28,5 @@ title: "Curriculum Vitae"
 ## Service
 
 - Deputy Chair, Monitoring Commission, Committee for Research Data Infrastructure, German Data Forum (RatSWD)
-- Member of the RISO advisory group, Federal Ministry of Research, Technology and Space (BMFTR); lead for the development path on findability of indicators and regions (since 2026)
 - Academic Member, European Corporate Governance Institute (ECGI)
 - Auditor, Society for Experimental Finance
